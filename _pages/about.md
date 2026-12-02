@@ -9,7 +9,7 @@ redirect_from:
 
 <!-- I am a fourth-year Ph.D. candidate in the [Department of Decisions, Operations and Technology](https://www.bschool.cuhk.edu.hk/departments/decisions-operations-and-technology/) at The Chinese University of Hong Kong (CUHK), where I am fortunate to be advised by [Prof. Weiquan Wang](https://www.bschool.cuhk.edu.hk/staff/wang-weiquan/). I hold a Bachelor's and Master's degrees from the School of Management at Huazhong University of Science and Technology.  -->
 
-I am a Research Assistant Professor in the Department of Information Systems at City University of Hong Kong. She received her Ph.D. in Information Systems from The Chinese University of Hong Kong. Her research interests include digital entrepreneurship, fintech, open innovation, and human-AI collaboration. 
+I am a Research Assistant Professor in the Department of Information Systems at City University of Hong Kong. I received my Ph.D. in Information Systems from The Chinese University of Hong Kong. My research interests include digital entrepreneurship, fintech, open innovation, and human-AI collaboration. 
 
 I am passionate about understanding the impact of emerging digital technologies on consumers and organizations in today's digital markets. My research approach involves a diverse toolkit, including econometrics, large-scale text analysis, and lab experiments, which helps me connect real-world observations with individual-level behavioral insights.
 
